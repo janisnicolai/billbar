@@ -1,18 +1,17 @@
 {
-  "version": "0.2.0",
-  "datum": "2026-11-23",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.2.0/BillBar-0.2.0.zip",
-  "sha256": "ed70d8d32a59b6901c8c038bd7e06db12f3b8fca031a88a344ddec1f4cf97f9e",
-  "groesse": 36375613,
+  "version": "0.3.0",
+  "datum": "2026-11-30",
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.3.0/BillBar-0.3.0.zip",
+  "sha256": "2e76629f1f3b89d8b05bea5a216fd1ea322ff74121c2031af5474b5d7b52c35a",
+  "groesse": 81915418,
   "neu": [
-    "Hilfe: Fragen zum Programm und zu Deinen Zahlen an ein KI-Modell auf Deinem Mac",
-    "Jetzt aktualisieren: ein Knopf holt Belege, ordnet Zahlungen zu und sichert die Daten",
-    "Das Murmeltier zeigt, ob alles erledigt ist",
-    "Erinnerung an Abgabefristen mit Fahrplan der nächsten zwölf Monate",
-    "Eingangsordner: Belege ohne Apple Mail",
-    "Private Konten und private Ausgaben direkt aus dem Kontoauszug",
-    "Aufgeräumte Oberfläche, Erklärungen hinter dem Info-Symbol"
+    "Neues Aussehen „Ablage“ auf allen Seiten",
+    "Anlage EÜR 2025 und Umsatzsteuererklärung 2025 und 2026 direkt an ELSTER senden (als Testfall erprobt, ein echter Versand steht noch aus)",
+    "Härteausgleich in der Schätzung der Einkommensteuer (Gewinn neben Arbeitslohn)",
+    "Handy-App zeigt einen Überblick",
+    "Eigenbeleg ohne Vorsteuerabzug, Angaben stehen im Änderungsprotokoll",
+    "Viele kleine Verbesserungen an Listen, Fenstern und der Hilfe"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "Q9fbYAAgyv117yfgJk2MASzbEXbS+v/xzxSLF6gd91UycCR26zoaWGGs7V68xx1QDmTUhWEJTZC5wUTcy8fhDg=="
+  "unterschrift": "Atj8D6m1TT4YGtVbVGNgpC+KxcuANY+CjykWwzQR5DfonKPaYli4ie1GDg/ZFn+wh7l3E8YZPnjewMtXM872DQ=="
 }
