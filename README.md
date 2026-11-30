@@ -1,6 +1,6 @@
 # BillBar
 
-Buchhaltung für Selbständige, Freiberufler und Kleinunternehmer in Deutschland, als Programm für den Mac. Rechnungen schreiben, Belege sammeln, Bankumsätze zuordnen, Umsatzsteuer-Voranmeldung und Einnahmenüberschussrechnung vorbereiten.
+Buchhaltung für Selbständige, Freiberufler und Kleinunternehmer in Deutschland, als Programm für den Mac. Rechnungen schreiben, Belege sammeln, Bankumsätze zuordnen, Umsatzsteuer-Voranmeldung und Einnahmenüberschussrechnung vorbereiten und auf Wunsch direkt an ELSTER senden.
 
 **Alles bleibt auf deinem Mac.** Kein Konto, keine Anmeldung, kein Server.
 
@@ -24,14 +24,22 @@ BillBar fragt einmal am Tag hier nach, ob es eine neue Fassung gibt, und meldet 
 ## Was ins Internet geht
 
 - Die tägliche Frage nach Updates (ein Abruf der Datei `aktuell.json` in diesem Repo, ohne Angaben über dich).
-- Nur wenn du es anstößt: das Laden eines KI-Modells für das Auslesen von Belegen. Das Modell selbst läuft danach auf deinem Mac.
+- Nur wenn du es anstößt:
+  - das Laden eines KI-Modells für das Auslesen von Belegen. Das Modell selbst läuft danach auf deinem Mac.
+  - der Versand an ELSTER („An ELSTER senden …“): verschlüsselt über ERiC, das Programm der Steuerverwaltung, mit deinem eigenen ELSTER-Zertifikat.
+  - der Versand von Mails (Rechnungen, Angebote, Mahnungen) über Apple Mail oder deinen eigenen Mailserver.
+  - der Abruf von Umsätzen bei deiner Bank (FinTS), wenn du ihn einrichtest; einmal eingeschaltet, kann er auch von selbst laufen.
+  - der Datenimport aus sevDesk.
+- Nur wenn du es einschaltest: etwa einmal pro Woche die Prüfung auf Gesetzesänderungen bei gesetze-im-internet.de, ohne Angaben über dich.
 
-Sonst nichts. Keine Nutzungsstatistik, keine Fehlerberichte.
+Sonst nichts. Keine Nutzungsstatistik, keine Fehlerberichte. Was genau jeweils übertragen wird, steht im Programm unter Einstellungen → „Über dieses Programm“ → „Was ins Internet geht“.
 
 ## Ehrlich gesagt
 
 - BillBar ist ein privates Projekt und kein geprüftes Steuerprogramm. Es ersetzt keine Steuerberatung. Prüfe die Zahlen, bevor du sie ans Finanzamt gibst.
-- Die Voranmeldung und die Anlage EÜR trägst du selbst in ELSTER ein. Für die Voranmeldung erzeugt BillBar eine Datei zum Hochladen in Mein ELSTER.
+- An ELSTER senden kann BillBar seit Fassung 0.3.0: Umsatzsteuer-Voranmeldung, Dauerfristverlängerung, Zusammenfassende Meldung, Anlage EÜR 2025 und Umsatzsteuererklärung 2025 und 2026. Gesendet wird nur auf deinen Klick, vorher zeigt BillBar jeden Wert. Erprobt ist das bisher nur im Testmodus der Steuerverwaltung, ein echter Versand steht noch aus. Du kannst die Werte weiter selbst in Mein ELSTER eintragen.
+- Die Einkommensteuererklärung sendet BillBar nicht.
+- Der Abruf bei der Bank (FinTS) ist noch nicht mit einer echten Bank erprobt. Der Import eines Kontoauszugs als Datei geht.
 - Bilanzierung (doppelte Buchführung) kann BillBar nicht.
 - Deine Daten liegen in `~/Library/Application Support/Buchhaltung/`. Richte in den Einstellungen eine Datensicherung auf eine externe Platte oder einen Cloud-Ordner ein.
 - Der Quelltext ist derzeit nicht öffentlich. In diesem Repo liegen nur die fertigen Programme.
