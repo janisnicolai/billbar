@@ -1,17 +1,16 @@
 {
-  "version": "0.3.0",
-  "datum": "2026-11-30",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.3.0/BillBar-0.3.0.zip",
-  "sha256": "2e76629f1f3b89d8b05bea5a216fd1ea322ff74121c2031af5474b5d7b52c35a",
-  "groesse": 81915418,
+  "version": "0.4.0",
+  "datum": "2026-12-06",
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.4.0/BillBar-0.4.0.zip",
+  "sha256": "1b0b917020ddcbac36fc2ed1102eba88918f67d3765780ea47aee476e18a0996",
+  "groesse": 82137545,
   "neu": [
-    "Neues Aussehen „Ablage“ auf allen Seiten",
-    "Anlage EÜR 2025 und Umsatzsteuererklärung 2025 und 2026 direkt an ELSTER senden (als Testfall erprobt, ein echter Versand steht noch aus)",
-    "Härteausgleich in der Schätzung der Einkommensteuer (Gewinn neben Arbeitslohn)",
-    "Handy-App zeigt einen Überblick",
-    "Eigenbeleg ohne Vorsteuerabzug, Angaben stehen im Änderungsprotokoll",
-    "Viele kleine Verbesserungen an Listen, Fenstern und der Hilfe"
+    "Private Konten mit Vorschlägen für die Einkommensteuer",
+    "Krankheitskosten über der zumutbaren Belastung in der Schätzung",
+    "Umsatzsteuer-Zahlung Anfang Januar dem alten Jahr zuordnen",
+    "Reverse Charge beim Einkauf mit 19 oder 7 Prozent",
+    "Aufgeräumte Oberfläche, auch im schmalen Fenster"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "Atj8D6m1TT4YGtVbVGNgpC+KxcuANY+CjykWwzQR5DfonKPaYli4ie1GDg/ZFn+wh7l3E8YZPnjewMtXM872DQ=="
+  "unterschrift": "y6r9ZASVgdr2HC8zwJCsjeJ8rVYvhbFyCQayikgV+GadjSlRNiSzncz0++ooE8Muy1cgfKRyl2rNGfDbHP3iCA=="
 }
