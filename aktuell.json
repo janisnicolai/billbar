@@ -1,16 +1,15 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "datum": "2026-12-06",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.4.0/BillBar-0.4.0.zip",
-  "sha256": "1b0b917020ddcbac36fc2ed1102eba88918f67d3765780ea47aee476e18a0996",
-  "groesse": 82137545,
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.5.0/BillBar-0.5.0.zip",
+  "sha256": "3e6685c548217f3e3ea13feb253aa7e3b074c4eb2e460441a96473fd6b2aafd1",
+  "groesse": 82501875,
   "neu": [
-    "Private Konten mit Vorschlägen für die Einkommensteuer",
-    "Krankheitskosten über der zumutbaren Belastung in der Schätzung",
-    "Umsatzsteuer-Zahlung Anfang Januar dem alten Jahr zuordnen",
-    "Reverse Charge beim Einkauf mit 19 oder 7 Prozent",
-    "Aufgeräumte Oberfläche, auch im schmalen Fenster"
+    "Neuer Auftritt: Teal und Orange auf warmem Papier, Schrift Montserrat für Überschriften, neues Logo",
+    "Handy-App neu gestaltet (0.2.5): Reiter, hell und dunkel, Belege ansehen, offene Rechnungen, Erinnerungen",
+    "Lizenztexte der mitgelieferten Bausteine liegen im Wortlaut im Programm",
+    "Vorbereitung für den Verkauf (Lizenzschlüssel, Probezeit): eingebaut, aber noch ausgeschaltet, es ändert sich nichts"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "y6r9ZASVgdr2HC8zwJCsjeJ8rVYvhbFyCQayikgV+GadjSlRNiSzncz0++ooE8Muy1cgfKRyl2rNGfDbHP3iCA=="
+  "unterschrift": "DggQenBlmhrDE6N5D80B02q4ijXm5qsxAwbqHV1YPk8ZkYdimv2JvY2JxwtDuWFsTYdurIyghO5Cy2mSmKuJBQ=="
 }
