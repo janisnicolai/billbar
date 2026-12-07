@@ -1,16 +1,14 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "datum": "2026-12-07",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.8.0/BillBar-0.8.0.zip",
-  "sha256": "268c45c2b6116175d586d03802fc67542a8bcd6208d18f9623070e39ce368a7f",
-  "groesse": 83204727,
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.8.1/BillBar-0.8.1.zip",
+  "sha256": "1da2efada390b4eae8a871032d761aa4202cebc61500714c3a7ba9923cbbfa71",
+  "groesse": 82696513,
   "neu": [
-    "Sicherheit: BillBar gibt Daten nur noch dem eigenen Programm heraus. Fremde Websites und Programme ohne Schlüssel werden abgewiesen",
-    "Zugang für Assistenten: ein Assistent wie Claude Code kann Posten auf Rechnungsentwürfe setzen, ohne Bank, Belege oder Steuer zu sehen (anfangs aus)",
-    "Neues Logo mit festem freundlichem Gesicht",
-    "Meldungen lassen sich mit einem Kreuz wegklicken",
-    "Übersicht: Knopf heißt „Neue Belege holen“, Zahlen laden neu, wenn das Fenster wieder nach vorn kommt"
+    "Produkte: mehrere auf einmal ändern (Kategorie setzen, Verkaufspreise um Prozent)",
+    "Übersicht „Was Dir bleibt“: zeigt klarer, was drin ist und was fehlt",
+    "„Was Dir bleibt“ rechnet genauer: Umsatzsteuer, Anschaffungen (im Jahr der Zahlung) und nicht abziehbare Ausgaben"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "ub1vCmMcB5+zIpTMAbD3HS7IhsStfpSYt8zvAA7AkY4gs4RMyH5lH+zEysklC0Ivm1BgTbUgpXT7i+DjHADYDA=="
+  "unterschrift": "KxWVobhIVA2gw5KlWrjt57Hn0PPHOp6XH+9w8v5i1KtcIr7nXtRqIFAkjXydWZTdH+Q6GDnA+QfXuUlX0H5QAA=="
 }
