@@ -1,16 +1,13 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "datum": "2026-12-07",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.7.0/BillBar-0.7.0.zip",
-  "sha256": "6a0e51a2adef908fff58339021fea464afdf814f3a114b2e5b2c3abf0862d616",
-  "groesse": 83036278,
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.7.1/BillBar-0.7.1.zip",
+  "sha256": "b35d4b583e8ee012719bb2e0720381d69479f1ce6527f9dcfdd0675e29818c93",
+  "groesse": 83041779,
   "neu": [
-    "Einfachere Texte im ganzen Programm, vor allem unter Einstellungen → KI-Modell",
-    "Aussehen: sechs neue Farbtöne, Hell ist die Vorgabe, neue dunkle Variante",
-    "Rechnung kopieren schlägt den nächsten Leistungszeitraum vor (November → Dezember)",
-    "Die Vorschau eines Entwurfs zeigt die voraussichtliche Rechnungsnummer",
-    "Status „Bezahlt“ ist deutlich grün"
+    "BillBar bietet beim Start an, sich in den Ordner „Programme“ zu legen, wenn es aus Downloads läuft. Von dort klappen Updates dann von selbst",
+    "Liegt in „Programme“ schon dieselbe oder eine neuere Fassung, öffnet BillBar diese statt einer zweiten Kopie"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "KMZOicPoeCklZzNCf7VqXsLU+nR/pfoeRuAWiyHQeLPMC1+k812X1g5gStZytd75+i+yk94NY5lh/MAoxc0YAg=="
+  "unterschrift": "em32lC/Nc36QLMigEgHTVFn9DyTwYVDWzdWPkIYF0/YLSeeVIBYyMQVfLoxeQUwBkmH5SZyGK//j0lFpTYVIBw=="
 }
