@@ -1,15 +1,15 @@
 {
-  "version": "0.5.0",
-  "datum": "2026-12-06",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.5.0/BillBar-0.5.0.zip",
-  "sha256": "3e6685c548217f3e3ea13feb253aa7e3b074c4eb2e460441a96473fd6b2aafd1",
-  "groesse": 82501875,
+  "version": "0.6.0",
+  "datum": "2026-12-07",
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.6.0/BillBar-0.6.0.zip",
+  "sha256": "76a311613c676b8f954d4555c18723f4cc255aa001e2e8b26de77057419f9634",
+  "groesse": 82605242,
   "neu": [
-    "Neuer Auftritt: Teal und Orange auf warmem Papier, Schrift Montserrat für Überschriften, neues Logo",
-    "Handy-App neu gestaltet (0.2.5): Reiter, hell und dunkel, Belege ansehen, offene Rechnungen, Erinnerungen",
-    "Lizenztexte der mitgelieferten Bausteine liegen im Wortlaut im Programm",
-    "Vorbereitung für den Verkauf (Lizenzschlüssel, Probezeit): eingebaut, aber noch ausgeschaltet, es ändert sich nichts"
+    "Zweiter Mac: BillBar auf einem zweiten Mac arbeitet im selben WLAN oder über Tailscale mit den Daten des ersten (Einstellungen → Zweiter Mac, Menü BillBar → Mit anderem Mac verbinden)",
+    "Einrichtung: Schritt 3 führt zu Ollama und lädt das KI-Modell mit einem Klick",
+    "Einstellungen → KI-Modell ist übersichtlicher: Stand, zwei Schalter, alles Weitere eingeklappt",
+    "Logo: Murmeltier etwas kleiner, mit mehr Luft nach oben"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "DggQenBlmhrDE6N5D80B02q4ijXm5qsxAwbqHV1YPk8ZkYdimv2JvY2JxwtDuWFsTYdurIyghO5Cy2mSmKuJBQ=="
+  "unterschrift": "7k/Fm4gHnJrOLg4X65LrQ9ZYqmhqRKuHO+VAgUxThVmbbEe+g1jX25Tyxr2PyyKaH9VSH04tCxGL1wRJiqNWCA=="
 }
