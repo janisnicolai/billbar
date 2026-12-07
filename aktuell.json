@@ -1,15 +1,16 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "datum": "2026-12-07",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.6.0/BillBar-0.6.0.zip",
-  "sha256": "76a311613c676b8f954d4555c18723f4cc255aa001e2e8b26de77057419f9634",
-  "groesse": 82605242,
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.7.0/BillBar-0.7.0.zip",
+  "sha256": "6a0e51a2adef908fff58339021fea464afdf814f3a114b2e5b2c3abf0862d616",
+  "groesse": 83036278,
   "neu": [
-    "Zweiter Mac: BillBar auf einem zweiten Mac arbeitet im selben WLAN oder über Tailscale mit den Daten des ersten (Einstellungen → Zweiter Mac, Menü BillBar → Mit anderem Mac verbinden)",
-    "Einrichtung: Schritt 3 führt zu Ollama und lädt das KI-Modell mit einem Klick",
-    "Einstellungen → KI-Modell ist übersichtlicher: Stand, zwei Schalter, alles Weitere eingeklappt",
-    "Logo: Murmeltier etwas kleiner, mit mehr Luft nach oben"
+    "Einfachere Texte im ganzen Programm, vor allem unter Einstellungen → KI-Modell",
+    "Aussehen: sechs neue Farbtöne, Hell ist die Vorgabe, neue dunkle Variante",
+    "Rechnung kopieren schlägt den nächsten Leistungszeitraum vor (November → Dezember)",
+    "Die Vorschau eines Entwurfs zeigt die voraussichtliche Rechnungsnummer",
+    "Status „Bezahlt“ ist deutlich grün"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "7k/Fm4gHnJrOLg4X65LrQ9ZYqmhqRKuHO+VAgUxThVmbbEe+g1jX25Tyxr2PyyKaH9VSH04tCxGL1wRJiqNWCA=="
+  "unterschrift": "KMZOicPoeCklZzNCf7VqXsLU+nR/pfoeRuAWiyHQeLPMC1+k812X1g5gStZytd75+i+yk94NY5lh/MAoxc0YAg=="
 }
