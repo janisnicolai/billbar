@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1",
+  "version": "0.10.0",
   "datum": "2026-12-08",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.9.1/BillBar-0.9.1.zip",
-  "sha256": "a399731ee879ebc7db32ee57cf5f59ba6c9c2269a2605480831fe9a6e31085f0",
-  "groesse": 83282064,
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.10.0/BillBar-0.10.0.zip",
+  "sha256": "d572f9bd6cc5ec3b6242f22212350a17e2e7ddb11509d4a924631ae8c567917f",
+  "groesse": 82939957,
   "neu": [
-    "Zweiter Mac: „Mit anderem Mac verbinden“ steht jetzt auch in den Einstellungen",
-    "Koppeln: Nach der Erlaubnis für das lokale Netzwerk versucht BillBar von selbst weiter",
-    "BillBar läuft nur noch einmal; nach dem Umzug nach „Programme“ lässt sich die geladene Kopie in den Papierkorb legen",
-    "Heller Streifen unter der Seitenleiste behoben"
+    "Benutzer: bis zu drei Personen an einem Mac, jede mit eigenen Daten, eigener Farbe und freiwilligem Passwort (Einstellungen → Benutzer)",
+    "Startbildschirm „Wer arbeitet gerade?“, sobald es mehr als einen Benutzer gibt",
+    "„Passwort vergessen?“: Passwort eines Benutzers mit Touch ID oder dem Passwort des Macs zurücksetzen",
+    "Startseite beim Öffnen im neuen Design"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "jG2jicofAs6ntA3c73Pqpz+/XHImH031unY37S0SySETr6B6BOExLmL+ODPKLRQLEe0pzQ/5if9OiYZ5n3PkAg=="
+  "unterschrift": "X8MgIcPe9RF5lkBlWOnYkUW9UBJDU9H6312wpkVTTC0JDnJZZSoelKsZ2dM/VgYmnlgDnbSWMhw59y3NUSEzBw=="
 }
