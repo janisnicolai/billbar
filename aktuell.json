@@ -1,14 +1,16 @@
 {
-  "version": "0.8.1",
-  "datum": "2026-12-07",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.8.1/BillBar-0.8.1.zip",
-  "sha256": "1da2efada390b4eae8a871032d761aa4202cebc61500714c3a7ba9923cbbfa71",
-  "groesse": 82696513,
+  "version": "0.9.0",
+  "datum": "2026-12-08",
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.9.0/BillBar-0.9.0.zip",
+  "sha256": "7ef8cc84a1288dd118e7bc88566f988d9b5a46ae7f24b3dd2cc3d73c3f49dec6",
+  "groesse": 83275265,
   "neu": [
-    "Produkte: mehrere auf einmal ändern (Kategorie setzen, Verkaufspreise um Prozent)",
-    "Übersicht „Was Dir bleibt“: zeigt klarer, was drin ist und was fehlt",
-    "„Was Dir bleibt“ rechnet genauer: Umsatzsteuer, Anschaffungen (im Jahr der Zahlung) und nicht abziehbare Ausgaben"
+    "Datensicherung verschlüsseln: je Sicherungsordner mit eigenem Kennwort (Einstellungen → Datensicherung)",
+    "Kopie ansehen: Ein zweiter Mac zeigt den Stand aus dem Sicherungsordner, nur zum Lesen",
+    "App-Sperre: beim Öffnen nach Touch ID oder dem Passwort des Macs fragen (Menü BillBar)",
+    "Beträge verdecken: Auge unten rechts macht Geldbeträge unscharf",
+    "Zurückspielen holt auch Belege und Rechnungen aus der Sicherung"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "KxWVobhIVA2gw5KlWrjt57Hn0PPHOp6XH+9w8v5i1KtcIr7nXtRqIFAkjXydWZTdH+Q6GDnA+QfXuUlX0H5QAA=="
+  "unterschrift": "QOESEEggFp3IpljUC61OWEG5BE6seAeT+q7EXFnibnJv7fofSxziJVyD6rT5hOppSQ9G2Awmk1pUE85IDrpIAw=="
 }
