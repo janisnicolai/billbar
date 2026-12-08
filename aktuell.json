@@ -1,16 +1,15 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "datum": "2026-12-08",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.9.0/BillBar-0.9.0.zip",
-  "sha256": "7ef8cc84a1288dd118e7bc88566f988d9b5a46ae7f24b3dd2cc3d73c3f49dec6",
-  "groesse": 83275265,
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.9.1/BillBar-0.9.1.zip",
+  "sha256": "a399731ee879ebc7db32ee57cf5f59ba6c9c2269a2605480831fe9a6e31085f0",
+  "groesse": 83282064,
   "neu": [
-    "Datensicherung verschlüsseln: je Sicherungsordner mit eigenem Kennwort (Einstellungen → Datensicherung)",
-    "Kopie ansehen: Ein zweiter Mac zeigt den Stand aus dem Sicherungsordner, nur zum Lesen",
-    "App-Sperre: beim Öffnen nach Touch ID oder dem Passwort des Macs fragen (Menü BillBar)",
-    "Beträge verdecken: Auge unten rechts macht Geldbeträge unscharf",
-    "Zurückspielen holt auch Belege und Rechnungen aus der Sicherung"
+    "Zweiter Mac: „Mit anderem Mac verbinden“ steht jetzt auch in den Einstellungen",
+    "Koppeln: Nach der Erlaubnis für das lokale Netzwerk versucht BillBar von selbst weiter",
+    "BillBar läuft nur noch einmal; nach dem Umzug nach „Programme“ lässt sich die geladene Kopie in den Papierkorb legen",
+    "Heller Streifen unter der Seitenleiste behoben"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "QOESEEggFp3IpljUC61OWEG5BE6seAeT+q7EXFnibnJv7fofSxziJVyD6rT5hOppSQ9G2Awmk1pUE85IDrpIAw=="
+  "unterschrift": "jG2jicofAs6ntA3c73Pqpz+/XHImH031unY37S0SySETr6B6BOExLmL+ODPKLRQLEe0pzQ/5if9OiYZ5n3PkAg=="
 }
