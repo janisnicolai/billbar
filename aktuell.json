@@ -1,15 +1,14 @@
 {
-  "version": "0.10.0",
-  "datum": "2026-12-08",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.10.0/BillBar-0.10.0.zip",
-  "sha256": "d572f9bd6cc5ec3b6242f22212350a17e2e7ddb11509d4a924631ae8c567917f",
-  "groesse": 82939957,
+  "version": "0.10.1",
+  "datum": "2026-12-09",
+  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.10.1/BillBar-0.10.1.zip",
+  "sha256": "b10b5e23578520517fa4f09121a121306c2c6740ab416a07fdc437c8e6eb008b",
+  "groesse": 82889528,
   "neu": [
-    "Benutzer: bis zu drei Personen an einem Mac, jede mit eigenen Daten, eigener Farbe und freiwilligem Passwort (Einstellungen → Benutzer)",
-    "Startbildschirm „Wer arbeitet gerade?“, sobald es mehr als einen Benutzer gibt",
-    "„Passwort vergessen?“: Passwort eines Benutzers mit Touch ID oder dem Passwort des Macs zurücksetzen",
-    "Startseite beim Öffnen im neuen Design"
+    "Handy-App 0.2.6: neue Versionen direkt in der App einspielen, im Reiter „Einstellungen“ mit „Jetzt aktualisieren“, ohne Browser",
+    "Handy-App im neuen Design wie am Mac, mit neuem Murmeltier und neuem Programmsymbol, hell und dunkel",
+    "Einmalig: Der Schritt von der bisherigen Handy-App auf 0.2.6 geht noch über „Neue Version laden“"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "X8MgIcPe9RF5lkBlWOnYkUW9UBJDU9H6312wpkVTTC0JDnJZZSoelKsZ2dM/VgYmnlgDnbSWMhw59y3NUSEzBw=="
+  "unterschrift": "k3ouQAK8NvBXqyJIRHs8Ev7Gcr/2ixszzQXddBB3nJBZu1nty6Q2BfOP/K1Tk+2HLj5hxq3mC6EYgRwiwcPKBw=="
 }
