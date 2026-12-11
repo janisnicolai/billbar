@@ -1,19 +1,14 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "datum": "2026-12-11",
-  "adresse": "https://billbar.app/laden/BillBar-0.11.0.zip",
-  "sha256": "b2ec1057f8609ba3df830380a476e2e22d6f4c4c7dac526621d23e69fcdbf038",
-  "groesse": 83470673,
+  "adresse": "https://billbar.app/laden/BillBar-0.12.0.zip",
+  "sha256": "851ee5643224f0359c0d2fbf703d60c3a613700d1278e300bb6beb80881be1f2",
+  "groesse": 83346153,
   "neu": [
-    "Drucken: Knopf an Rechnung, Angebot und Mahnung",
-    "Mahnung mit Verzugszinsen (Satz und Beginn trägst Du selbst ein)",
-    "Auftragsbestätigung und Lieferschein als PDF aus dem Angebot",
-    "Export für die Steuerberatung auch im Kontenrahmen SKR03",
-    "Kontoauszüge als CSV: Formate weiterer Banken berichtigt",
-    "Angestellte: Kategorie „Löhne und Gehälter“ und Hinweis „Lohnkosten?“ auf der Seite Bank (keine Lohnabrechnung)",
-    "Fehler im Hintergrund werden auf der Übersicht und an der Glocke gemeldet",
-    "Updates kommen jetzt von billbar.app"
+    "Neues Logo: das Murmeltier als Papierschnitt, in der Seitenleiste, auf der Übersicht, als Programmsymbol und in der Handy-App",
+    "Umstieg von einem anderen Programm: Rechnungen einzeln oder als Liste mit PDFs übernehmen (Einstellungen → Datenimport)",
+    "CSV-Import: Spalten von Hand zuordnen, wenn das Format nicht erkannt wird"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "RkpLWVzk2zhbTTcjSQzcoy+gg/3eTB/A61VTCPhTwS+LpecjG7jpEtfhDM2gJVJ2Ad+yHkqjNc6Bo2BENEfKAA=="
+  "unterschrift": "Xk4Ob2w7O9nGukDHaJHlnocTMo0ZKaL1VKcS0LYdrEk670sGBsssDMp1f9s4ZpmxHEt4a+FI6aNzF53rqTtqCQ=="
 }
