@@ -1,14 +1,19 @@
 {
-  "version": "0.10.1",
-  "datum": "2026-12-09",
-  "adresse": "https://github.com/janisnicolai/billbar/releases/download/v0.10.1/BillBar-0.10.1.zip",
-  "sha256": "b10b5e23578520517fa4f09121a121306c2c6740ab416a07fdc437c8e6eb008b",
-  "groesse": 82889528,
+  "version": "0.11.0",
+  "datum": "2026-12-11",
+  "adresse": "https://billbar.app/laden/BillBar-0.11.0.zip",
+  "sha256": "b2ec1057f8609ba3df830380a476e2e22d6f4c4c7dac526621d23e69fcdbf038",
+  "groesse": 83470673,
   "neu": [
-    "Handy-App 0.2.6: neue Versionen direkt in der App einspielen, im Reiter „Einstellungen“ mit „Jetzt aktualisieren“, ohne Browser",
-    "Handy-App im neuen Design wie am Mac, mit neuem Murmeltier und neuem Programmsymbol, hell und dunkel",
-    "Einmalig: Der Schritt von der bisherigen Handy-App auf 0.2.6 geht noch über „Neue Version laden“"
+    "Drucken: Knopf an Rechnung, Angebot und Mahnung",
+    "Mahnung mit Verzugszinsen (Satz und Beginn trägst Du selbst ein)",
+    "Auftragsbestätigung und Lieferschein als PDF aus dem Angebot",
+    "Export für die Steuerberatung auch im Kontenrahmen SKR03",
+    "Kontoauszüge als CSV: Formate weiterer Banken berichtigt",
+    "Angestellte: Kategorie „Löhne und Gehälter“ und Hinweis „Lohnkosten?“ auf der Seite Bank (keine Lohnabrechnung)",
+    "Fehler im Hintergrund werden auf der Übersicht und an der Glocke gemeldet",
+    "Updates kommen jetzt von billbar.app"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "k3ouQAK8NvBXqyJIRHs8Ev7Gcr/2ixszzQXddBB3nJBZu1nty6Q2BfOP/K1Tk+2HLj5hxq3mC6EYgRwiwcPKBw=="
+  "unterschrift": "RkpLWVzk2zhbTTcjSQzcoy+gg/3eTB/A61VTCPhTwS+LpecjG7jpEtfhDM2gJVJ2Ad+yHkqjNc6Bo2BENEfKAA=="
 }
