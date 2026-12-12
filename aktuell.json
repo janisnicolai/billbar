@@ -1,14 +1,16 @@
 {
-  "version": "0.12.0",
-  "datum": "2026-12-11",
-  "adresse": "https://billbar.app/laden/BillBar-0.12.0.zip",
-  "sha256": "851ee5643224f0359c0d2fbf703d60c3a613700d1278e300bb6beb80881be1f2",
-  "groesse": 83346153,
+  "version": "0.13.0",
+  "datum": "2026-12-12",
+  "adresse": "https://billbar.app/laden/BillBar-0.13.0.zip",
+  "sha256": "74c63080143be653936601b1ab9775abfd1d17e139d76aec055afafcb94adf11",
+  "groesse": 83354926,
   "neu": [
-    "Neues Logo: das Murmeltier als Papierschnitt, in der Seitenleiste, auf der Übersicht, als Programmsymbol und in der Handy-App",
-    "Umstieg von einem anderen Programm: Rechnungen einzeln oder als Liste mit PDFs übernehmen (Einstellungen → Datenimport)",
-    "CSV-Import: Spalten von Hand zuordnen, wenn das Format nicht erkannt wird"
+    "Neues Aussehen: BillBar sieht jetzt aus wie aus Papier und Pappe gebaut, mit ruhigerer Farbpalette in hell und dunkel.",
+    "Rechnungen, Angebote, Mahnungen und Belege erscheinen in einer eigenen Vorschau als Papier. Text markieren geht dort nicht mehr, dafür gibt es weiter „PDF herunterladen“ und „Original öffnen“.",
+    "„Bezahlt“ und „Überfällig“ sind ruhigere Marken statt voller Farbflächen.",
+    "Lange Listen werden unten nicht mehr von den schwebenden Knöpfen verdeckt.",
+    "Hilfe: Der Kontostand kommt beim Abruf per FinTS von der Bank."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "Xk4Ob2w7O9nGukDHaJHlnocTMo0ZKaL1VKcS0LYdrEk670sGBsssDMp1f9s4ZpmxHEt4a+FI6aNzF53rqTtqCQ=="
+  "unterschrift": "vrGgPAYtUa7UuCqfL30shaUBPU6kFusEVj3eIGg1bhWBzhh7ZAEdxamnddxaPOOcr7bT6mIDlkg+wUOLlR0tBg=="
 }
