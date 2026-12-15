@@ -1,16 +1,19 @@
 {
-  "version": "0.13.0",
-  "datum": "2026-12-12",
-  "adresse": "https://billbar.app/laden/BillBar-0.13.0.zip",
-  "sha256": "74c63080143be653936601b1ab9775abfd1d17e139d76aec055afafcb94adf11",
-  "groesse": 83354926,
+  "version": "0.14.0",
+  "datum": "2026-12-15",
+  "adresse": "https://billbar.app/laden/BillBar-0.14.0.zip",
+  "sha256": "b4e3613d25b7e7f426913858d49d0b916136978860a53e847ef149f3daca8151",
+  "groesse": 83427338,
   "neu": [
-    "Neues Aussehen: BillBar sieht jetzt aus wie aus Papier und Pappe gebaut, mit ruhigerer Farbpalette in hell und dunkel.",
-    "Rechnungen, Angebote, Mahnungen und Belege erscheinen in einer eigenen Vorschau als Papier. Text markieren geht dort nicht mehr, dafür gibt es weiter „PDF herunterladen“ und „Original öffnen“.",
-    "„Bezahlt“ und „Überfällig“ sind ruhigere Marken statt voller Farbflächen.",
-    "Lange Listen werden unten nicht mehr von den schwebenden Knöpfen verdeckt.",
-    "Hilfe: Der Kontostand kommt beim Abruf per FinTS von der Bank."
+    "Bank: Importierst Du einen Kontoauszug als Datei, obwohl die Umsätze schon per Abruf oder aus einer anderen Datei da sind, werden sie nicht mehr doppelt angelegt.",
+    "Rechnungen: Ein Doppelklick legt keine zweite Stornorechnung mehr an. Das Storno einer mit Skonto bezahlten Rechnung nimmt nur zurück, was eingegangen ist.",
+    "EÜR: Die Vorsteuer einer im Voraus bezahlten größeren Anschaffung zählt im Jahr der Zahlung, Einnahme-Belege stehen in der passenden Zeile.",
+    "Hattest Du einen dieser Fälle, können sich Werte in EÜR und Voranmeldung gegenüber vorher ändern. Bitte einmal nachsehen.",
+    "Datensicherung: Schlägt sie fehl, steht das jetzt da statt „gesichert“. Geänderte Dateien gleicher Größe kommen mit in die Sicherung.",
+    "Belege und Mail: Eine Mail wird nicht mehr zweimal zum Beleg, ein hängendes PDF hält das Auslesen nicht mehr an, ein unbekanntes Land bekommt einen Hinweis am Beleg.",
+    "Handy-App 0.2.14: Fehler beim Senden von Belegen behoben.",
+    "Antwortet BillBar nicht, steht jetzt eine deutsche Meldung mit dem nächsten Schritt da. Im Menü „Hilfe“ steht, wie Du Hilfe bekommst."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "vrGgPAYtUa7UuCqfL30shaUBPU6kFusEVj3eIGg1bhWBzhh7ZAEdxamnddxaPOOcr7bT6mIDlkg+wUOLlR0tBg=="
+  "unterschrift": "Z2fiqOFouqDBMmkmTWqDUQ+wmQtoRX7XntOp/iv3l+v3toRJ3l6MISzJtRGAnWd3JszJ2SZZo+Mgf3dX5Cs3Cg=="
 }
