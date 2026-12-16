@@ -1,13 +1,19 @@
 {
-  "version": "0.14.2",
+  "version": "0.15.0",
   "datum": "2026-12-16",
-  "adresse": "https://billbar.app/laden/BillBar-0.14.2.zip",
-  "sha256": "3388f79a042275e1c2754979cf6cb29a329b909b394ee4b86a8279fa24ee03a9",
-  "groesse": 83386649,
+  "adresse": "https://billbar.app/laden/BillBar-0.15.0.zip",
+  "sha256": "4c85964a71b8e2b16a2a0f24fa21ea2e67cae1c49c19eff319119065f4e5ce03",
+  "groesse": 84295447,
   "neu": [
-    "Bankabruf bei der DKB: BillBar fragt die Kontoliste jetzt so ab, wie die Bank es verlangt. Bisher endete der Abruf nach der Freigabe mit „Dialog abgebrochen“. Ob das den Fehler ganz behebt, zeigt sich erst an der Bank.",
-    "Lehnt eine Bank den Abruf ab, nennt BillBar jetzt alle Gründe, die die Bank meldet, und schreibt sie ins Protokoll des Dienstes."
+    "Bankabruf: Noch nicht gebuchte (vorgemerkte) Umsätze werden übernommen und gekennzeichnet. Der Kontostand zeigt den aktuellen Stand, dahinter steht, was davon noch nicht gebucht ist. An einer echten Bank ist das noch nicht ausprobiert.",
+    "Kleinunternehmer oder mit Umsatzsteuer gilt jetzt je Kalenderjahr (Einstellungen, „Umsatzsteuer“, Liste „Je Jahr“). Ein Jahr, für das schon Voranmeldungen abgegeben sind, behält beim Wechsel seinen Stand.",
+    "Storno einer bezahlten Rechnung zählt erst mit der Erstattung zurück. Skonto und ausgebuchte Reste mindern bei Soll-Versteuerung die Umsatzsteuer.",
+    "0 % Umsatzsteuer mit Grund: Steuerfreie Leistungen tragen den Hinweis auf der Rechnung und in der E-Rechnung. Für durchlaufende Posten und Leistungen im Ausland ist die Darstellung in der E-Rechnung noch offen.",
+    "Geringwertige Wirtschaftsgüter zählen im Jahr der Anschaffung. Schon abgegebene Jahre bleiben, wie sie erklärt wurden; dazu zählt jetzt auch ein Jahr, dessen Erklärung über ELSTER gesendet ist.",
+    "ELSTER: Gesendet wird nur, was „Prüfen“ gezeigt hat. Sondervorauszahlung (Kz 39) im Dezember.",
+    "Beträge werden an weiteren Stellen ohne Kommazahlen-Rundung gerechnet, Schreibvorgänge in der Datenbank sind gegen gleichzeitige Zugriffe abgesichert.",
+    "Handy-App 0.2.15: PDF-Seiten werden erst beim Blättern gezeichnet."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "PtQSLjiB7W6ODJkIpPkmFZSqLr9NPzA0bafmxLOFKu+1BxLHl6eniRuM8Ngl+9lr5geU7ipwUxkdAimgvbGBDA=="
+  "unterschrift": "cj66k4BIV2ptBKSCXiL63baTNY29PU8Rx5CT2sJ5L346ncsrqo5puy9Sn+kzzG3A2ni3wAtZOD0T/Th1z5BMAw=="
 }
