@@ -1,18 +1,19 @@
 {
-  "version": "0.16.0",
+  "version": "0.17.0",
   "datum": "2026-12-16",
-  "adresse": "https://billbar.app/laden/BillBar-0.16.0.zip",
-  "sha256": "d28049f5f6bfb216d102f0b29f3adf0e31a34f0f14047ebc74f0c0afdb3cef36",
-  "groesse": 84653686,
+  "adresse": "https://billbar.app/laden/BillBar-0.17.0.zip",
+  "sha256": "2efe307d1744db1c968f09d48ae00c9f69f79ee0dbe439b97745632a31e5a3ba",
+  "groesse": 84350012,
   "neu": [
-    "Neu: Rechner für die private Nutzung eines Betriebsfahrzeugs (Ausgaben, Reiter „Betriebsfahrzeug“): 1-%-Regel oder Fahrtenbuch, Fahrten zur Betriebsstätte, Kostendeckelung, Umsatzsteuer. Die Werte gehen in EÜR, Voranmeldung und Umsatzsteuererklärung. Nicht abgedeckte Fälle und offene Steuerfragen nennt das Programm an der Stelle.",
-    "Neu: Einstiegsjahr (Einstellungen). Wer von einem anderen Programm umsteigt, sagt, ab welchem Jahr BillBar rechnet. Frühere Jahre gelten als im alten Programm erklärt und sind für ELSTER gesperrt; BillBar zeigt, was aus ihnen noch in die alte Erklärung gehört.",
-    "Kleinunternehmer: Der Umsatz des Vorjahres lässt sich eintragen, wenn er nicht aus BillBar kommt.",
-    "Das Programmfenster öffnet sich wieder auf dem Monitor, auf dem es zuletzt war. Einmal an den gewünschten Ort schieben, danach bleibt es dort. An mehreren Monitoren gemessen, mit einem echten Update noch nicht ausprobiert.",
-    "Bankabruf: Nennt eine Bank die Liste der TAN-Medien nicht vorab, steht das nur noch als Hinweis im Protokoll, nicht mehr als Warnung. Der Abruf läuft wie bisher.",
-    "Texte mit Zahl und Hauptwort stimmen in Einzahl und Mehrzahl („1 Umsatz“ statt „1 Umsätze“).",
-    "Steuerliche Zahlen wie die Grenze für Geschenke, der Anteil der Bewirtung und Fristen stehen jetzt an einer geprüften Stelle mit Paragraf. Keine Zahl hat sich geändert."
+    "Wichtig: Beträge mit Tausenderpunkt werden richtig gelesen. „2.000“ sind jetzt 2.000 €, vorher las das Programm in fast allen Betragsfeldern 2 €. Was nicht eindeutig ist (zum Beispiel „1234.567“), bekommt einen Hinweis am Feld und wird nicht gespeichert. Gespeicherte Beträge ändert das Update nicht: Wer früher Beträge mit Tausenderpunkt und ohne Komma getippt hat, sieht sie bitte einmal durch.",
+    "Dieselbe Regel gilt für Mengen, Kilometer, Flächen und Sätze („1.200“ km sind 1200 km, vorher 1,2). Der Umrechnungskurs versteht Punkt und Komma als Dezimalzeichen.",
+    "Neu für Umsteiger: Abschnitt „Stand aus dem alten Programm“ am Beleg einer Anschaffung, die vor dem Einstiegsjahr liegt. BillBar zeigt seinen eigenen Buchwert; Du bestätigst ihn oder trägst Buchwert, Restlaufzeit, Methode, Sonderabschreibung und Herabsetzung aus dem alten Programm ein. Noch nicht dabei: Sammelposten, Übernahme als Liste, Verkauf oder Ausscheiden einer Anlage.",
+    "Abgegebene Jahre sind bei der Abschreibung geschützt: Nutzungsdauer, Kaufdatum, Betrag und Kategorie einer Anschaffung lassen sich nicht mehr so ändern, dass sich die Abschreibung eines abgegebenen Jahres ändert. BillBar sagt, warum, und nennt den Ausweg.",
+    "Das Auge (Beträge verdecken) verdeckt nur noch Kontostände und die Hauptsummen auf Übersicht, Steuern, Auswertungen und Einkommensteuer. Einzelne Beträge in Listen, Belegen und Rechnungen und die steuerlichen Werte in den Einstellungen bleiben lesbar.",
+    "Bank: Hinweis an der Marke „noch nicht gebucht“, dass die Bank solche Umsätze erst später bucht und BillBar sie dann von selbst übernimmt. Wie lange das dauert, hängt von der Bank ab.",
+    "Zuordnen: Bei Kartenzahlungen in fremder Währung liest BillBar den Originalbetrag aus dem Verwendungszweck (bisher für eine Bank belegt). Die Rückfrage nennt nur noch, was wirklich abweicht.",
+    "Beleg: Ein einzelner Tag gilt nicht mehr als „Zeitraum (Abo)“."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "F7rzaVq3Rs25ydPmVJ+RepME/ZC5Vy6gLS49shjRRzBdy/1VudolJ5UwrePw4Ejqh2Z0V3WXIcW9TafXSNZvCg=="
+  "unterschrift": "7y7tvLY9ri8JgKFvc7p9ZqG6QmdQFFGWU/okZdl4y8ZeZS0mqjAB1voOZtSfWh/L0n/+BOmUaJ9TSbINNA6jAA=="
 }
