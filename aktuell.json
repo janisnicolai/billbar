@@ -1,13 +1,13 @@
 {
-  "version": "0.14.1",
+  "version": "0.14.2",
   "datum": "2026-12-16",
-  "adresse": "https://billbar.app/laden/BillBar-0.14.1.zip",
-  "sha256": "ea38c395da6722a5f8367c560c2262a2c4be7d8dda0e838f3377bc94f80888f8",
-  "groesse": 83431417,
+  "adresse": "https://billbar.app/laden/BillBar-0.14.2.zip",
+  "sha256": "3388f79a042275e1c2754979cf6cb29a329b909b394ee4b86a8279fa24ee03a9",
+  "groesse": 83386649,
   "neu": [
-    "App-Sperre: BillBar blieb gesperrt, wenn beim Entsperren gerade der Hinweis auf ein Update offen war, und „Entsperren …“ tat nichts. Das ist behoben.",
-    "Ist BillBar gesperrt, erscheint der Hinweis auf ein Update erst nach dem Entsperren."
+    "Bankabruf bei der DKB: BillBar fragt die Kontoliste jetzt so ab, wie die Bank es verlangt. Bisher endete der Abruf nach der Freigabe mit „Dialog abgebrochen“. Ob das den Fehler ganz behebt, zeigt sich erst an der Bank.",
+    "Lehnt eine Bank den Abruf ab, nennt BillBar jetzt alle Gründe, die die Bank meldet, und schreibt sie ins Protokoll des Dienstes."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "kTxBBwxeXdf9jx1UxD7yBWQwbKkpbuW7mI5BEpUbvc1HD5N9Bn5ECj+WkNhDfLy+u/fXDwesKpcm9YSws4l0Cg=="
+  "unterschrift": "PtQSLjiB7W6ODJkIpPkmFZSqLr9NPzA0bafmxLOFKu+1BxLHl6eniRuM8Ngl+9lr5geU7ipwUxkdAimgvbGBDA=="
 }
