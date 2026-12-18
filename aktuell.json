@@ -1,19 +1,18 @@
 {
-  "version": "0.17.0",
-  "datum": "2026-12-16",
-  "adresse": "https://billbar.app/laden/BillBar-0.17.0.zip",
-  "sha256": "2efe307d1744db1c968f09d48ae00c9f69f79ee0dbe439b97745632a31e5a3ba",
-  "groesse": 84350012,
+  "version": "0.18.0",
+  "datum": "2026-12-18",
+  "adresse": "https://billbar.app/laden/BillBar-0.18.0.zip",
+  "sha256": "0a45294f70f147705b16a44a72b67e5e7c6f9ee32d7393e075332fe0baafed02",
+  "groesse": 84977039,
   "neu": [
-    "Wichtig: Beträge mit Tausenderpunkt werden richtig gelesen. „2.000“ sind jetzt 2.000 €, vorher las das Programm in fast allen Betragsfeldern 2 €. Was nicht eindeutig ist (zum Beispiel „1234.567“), bekommt einen Hinweis am Feld und wird nicht gespeichert. Gespeicherte Beträge ändert das Update nicht: Wer früher Beträge mit Tausenderpunkt und ohne Komma getippt hat, sieht sie bitte einmal durch.",
-    "Dieselbe Regel gilt für Mengen, Kilometer, Flächen und Sätze („1.200“ km sind 1200 km, vorher 1,2). Der Umrechnungskurs versteht Punkt und Komma als Dezimalzeichen.",
-    "Neu für Umsteiger: Abschnitt „Stand aus dem alten Programm“ am Beleg einer Anschaffung, die vor dem Einstiegsjahr liegt. BillBar zeigt seinen eigenen Buchwert; Du bestätigst ihn oder trägst Buchwert, Restlaufzeit, Methode, Sonderabschreibung und Herabsetzung aus dem alten Programm ein. Noch nicht dabei: Sammelposten, Übernahme als Liste, Verkauf oder Ausscheiden einer Anlage.",
-    "Abgegebene Jahre sind bei der Abschreibung geschützt: Nutzungsdauer, Kaufdatum, Betrag und Kategorie einer Anschaffung lassen sich nicht mehr so ändern, dass sich die Abschreibung eines abgegebenen Jahres ändert. BillBar sagt, warum, und nennt den Ausweg.",
-    "Das Auge (Beträge verdecken) verdeckt nur noch Kontostände und die Hauptsummen auf Übersicht, Steuern, Auswertungen und Einkommensteuer. Einzelne Beträge in Listen, Belegen und Rechnungen und die steuerlichen Werte in den Einstellungen bleiben lesbar.",
-    "Bank: Hinweis an der Marke „noch nicht gebucht“, dass die Bank solche Umsätze erst später bucht und BillBar sie dann von selbst übernimmt. Wie lange das dauert, hängt von der Bank ab.",
-    "Zuordnen: Bei Kartenzahlungen in fremder Währung liest BillBar den Originalbetrag aus dem Verwendungszweck (bisher für eine Bank belegt). Die Rückfrage nennt nur noch, was wirklich abweicht.",
-    "Beleg: Ein einzelner Tag gilt nicht mehr als „Zeitraum (Abo)“."
+    "Bankabruf ohne Internet: keine Fehlermeldung mehr. BillBar wartet und ruft ab, sobald das Netz wieder da ist. Hält das an, steht auf der Übersicht und der Seite Bank eine graue Zeile „Keine Internetverbindung“; ihr Infosymbol sagt, wofür BillBar Internet braucht. Antwortet nur die Bank nicht, meldet BillBar „Bankabruf gescheitert“ erst, wenn das über eine Stunde anhält.",
+    "Bankabruf: Verlangt Deine Bank bei jedem automatischen Abruf eine Freigabe in der Banking-App, ruft BillBar dieses Konto nur noch auf Deinen Klick ab; an der Kontokarte steht dann „Deine Bank verlangt bei jedem Abruf eine Freigabe“. Will die Bank im Hintergrund eine Freigabe, zeigt BillBar eine Mitteilung von macOS mit dem Namen des Kontos.",
+    "Bankabruf: Lehnt die Bank die gespeicherte PIN ab, ruft BillBar mit ihr nicht mehr ab, auch nicht von Hand. An der Kontokarte steht „PIN neu eingeben“; klappt der Abruf, ersetzt die neue PIN die im Schlüsselbund.",
+    "Vorgemerkte Umsätze: Meldet die Bank denselben vorgemerkten Umsatz an mehreren Stellen ihrer Antwort, zählt er einmal. Noch offen: Führt die Bank für eine Zahlung zwei Vormerkungen mit eigener Kennung, zeigt BillBar beide, bis der Umsatz gebucht ist.",
+    "Neu am Beleg: „Rechnung kam später an“ mit dem Feld „Rechnung erhalten am“. Die Vorsteuer zählt dann in Voranmeldung und Umsatzsteuererklärung im Zeitraum dieses Tages; die EÜR zählt weiter nach dem Zahlungstag. Der Export für die Betriebsprüfung hat dafür am Ende der Tabelle Belege die neue Spalte „RechnungErhaltenAm“.",
+    "Abgegebene Jahre sind jetzt bei allen Belegen geschützt, nicht nur bei der Abschreibung: Eine Änderung, die eine Zahl eines abgegebenen Jahres ändern würde (EÜR, Anlageverzeichnis, Umsatzsteuererklärung), lehnt BillBar ab, sagt, welches Jahr, und nennt den Ausweg. Das gilt auch beim Betriebsfahrzeug und beim Investitionsabzugsbetrag.",
+    "Für Umsteiger: Belege aus Jahren vor Deinem Einstieg in BillBar lassen sich berichtigen. Würde eine Änderung Zahlen eines solchen Jahres ändern, zeigt BillBar einen Knopf wie „2023 berichtigen“; zurücknehmen unter Einstellungen → Buchhaltung und Steuer in der Liste „Je Jahr“. Diese Jahre tragen dort die Marke „altes Programm“."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "7y7tvLY9ri8JgKFvc7p9ZqG6QmdQFFGWU/okZdl4y8ZeZS0mqjAB1voOZtSfWh/L0n/+BOmUaJ9TSbINNA6jAA=="
+  "unterschrift": "Ju6nTQwGDEivVjSN36qbtqqxq9wpUs2pBz37F9Jw+Ntu51XhIOzAo5QAFW6Ram0KP1L5z1eAAUEu9J7gmC4gBQ=="
 }
