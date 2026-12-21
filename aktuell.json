@@ -1,18 +1,19 @@
 {
-  "version": "0.18.0",
-  "datum": "2026-12-18",
-  "adresse": "https://billbar.app/laden/BillBar-0.18.0.zip",
-  "sha256": "0a45294f70f147705b16a44a72b67e5e7c6f9ee32d7393e075332fe0baafed02",
-  "groesse": 84977039,
+  "version": "0.19.0",
+  "datum": "2026-12-21",
+  "adresse": "https://billbar.app/laden/BillBar-0.19.0.zip",
+  "sha256": "9957f9e2560c04c7914230f11b8ddce0a26fbe7dd0eb6112af70daaea312e102",
+  "groesse": 91093684,
   "neu": [
-    "Bankabruf ohne Internet: keine Fehlermeldung mehr. BillBar wartet und ruft ab, sobald das Netz wieder da ist. Hält das an, steht auf der Übersicht und der Seite Bank eine graue Zeile „Keine Internetverbindung“; ihr Infosymbol sagt, wofür BillBar Internet braucht. Antwortet nur die Bank nicht, meldet BillBar „Bankabruf gescheitert“ erst, wenn das über eine Stunde anhält.",
-    "Bankabruf: Verlangt Deine Bank bei jedem automatischen Abruf eine Freigabe in der Banking-App, ruft BillBar dieses Konto nur noch auf Deinen Klick ab; an der Kontokarte steht dann „Deine Bank verlangt bei jedem Abruf eine Freigabe“. Will die Bank im Hintergrund eine Freigabe, zeigt BillBar eine Mitteilung von macOS mit dem Namen des Kontos.",
-    "Bankabruf: Lehnt die Bank die gespeicherte PIN ab, ruft BillBar mit ihr nicht mehr ab, auch nicht von Hand. An der Kontokarte steht „PIN neu eingeben“; klappt der Abruf, ersetzt die neue PIN die im Schlüsselbund.",
-    "Vorgemerkte Umsätze: Meldet die Bank denselben vorgemerkten Umsatz an mehreren Stellen ihrer Antwort, zählt er einmal. Noch offen: Führt die Bank für eine Zahlung zwei Vormerkungen mit eigener Kennung, zeigt BillBar beide, bis der Umsatz gebucht ist.",
-    "Neu am Beleg: „Rechnung kam später an“ mit dem Feld „Rechnung erhalten am“. Die Vorsteuer zählt dann in Voranmeldung und Umsatzsteuererklärung im Zeitraum dieses Tages; die EÜR zählt weiter nach dem Zahlungstag. Der Export für die Betriebsprüfung hat dafür am Ende der Tabelle Belege die neue Spalte „RechnungErhaltenAm“.",
-    "Abgegebene Jahre sind jetzt bei allen Belegen geschützt, nicht nur bei der Abschreibung: Eine Änderung, die eine Zahl eines abgegebenen Jahres ändern würde (EÜR, Anlageverzeichnis, Umsatzsteuererklärung), lehnt BillBar ab, sagt, welches Jahr, und nennt den Ausweg. Das gilt auch beim Betriebsfahrzeug und beim Investitionsabzugsbetrag.",
-    "Für Umsteiger: Belege aus Jahren vor Deinem Einstieg in BillBar lassen sich berichtigen. Würde eine Änderung Zahlen eines solchen Jahres ändern, zeigt BillBar einen Knopf wie „2023 berichtigen“; zurücknehmen unter Einstellungen → Buchhaltung und Steuer in der Liste „Je Jahr“. Diese Jahre tragen dort die Marke „altes Programm“."
+    "Kontostand: „Stand …“ zeigt nie mehr ein Datum in der Zukunft. Kündigt die Bank eine Buchung für einen späteren Tag an (etwa den nächsten Bankarbeitstag oder nach Neujahr), steht der Umsatz beim Tag des Abrufs mit der Marke „noch nicht gebucht, Buchung laut Bank am …“.",
+    "Bankabruf: Ein Konto wird erst „nur auf Klick“, wenn die Bank beim automatischen Abruf innerhalb von 7 Tagen zweimal eine Freigabe in der Banking-App verlangt. Schon bei der ersten Anfrage sagt BillBar, was beim zweiten Mal passiert; an der Kontokarte steht der Grund und der Knopf „Wieder automatisch abrufen“.",
+    "Neu: Nachricht ans Finanzamt (Seite Steuern) mit Betreff, Text und PDF-Anhängen. BillBar prüft sie mit ELSTER, ohne zu senden, und zeigt eine Vorschau. Senden verlangt ein Organisationszertifikat oder ein mit Deiner Steuer-IdNr. registriertes Zertifikat.",
+    "Jahreswechsel: Belege vom Dezember, die im Januar noch unbezahlt sind, sortiert BillBar nicht mehr still aus. Ist eine Rechnung oder ein Beleg von Hand als bezahlt erfasst und kommt die Buchung auf dem Konto in einem anderen Jahr oder Voranmeldungszeitraum, fragt BillBar, welcher Tag gilt; bis dahin zählt der Tag von Hand.",
+    "Bank: Eine Kundenzahlung, zu der eine Rechnung über denselben Betrag passt, wird nie mehr als Erstattung gewertet. Eine Sammelüberweisung rechnet mit dem offenen Rest jeder Rechnung, die letzte darf einen Teilbetrag bekommen.",
+    "Mahnung: Hat sich der offene Betrag seit dem Erzeugen geändert (etwa durch eine Teilzahlung), bricht der Versand ab und nennt beide Beträge.",
+    "Belege: Gleiche Rechnungsnummer sortiert nur noch aus, wenn auch Betrag und Datum gleich sind, Gutschriften nie. Ein Fund aus einer Mail gilt nur bei passendem Händler als schon belegt. Ein gebuchter Umsatz entfernt nur noch den passenden vorgemerkten.",
+    "Kleinigkeiten: Die Meldung „Bankabruf gescheitert“ bleibt nach dem Wegklicken weg, bis ein neuer Abruf scheitert; „Ohne Beleg → Privat“ erklärt sich besser."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "Ju6nTQwGDEivVjSN36qbtqqxq9wpUs2pBz37F9Jw+Ntu51XhIOzAo5QAFW6Ram0KP1L5z1eAAUEu9J7gmC4gBQ=="
+  "unterschrift": "zbNYguJk44qr8i+oxrb6SRuTlaOhOO033FQVx5bcR2LmoZ6Wb2k25GvhAfA1caewZ5NSuWtkbyR4Iz0nv+fBBg=="
 }
