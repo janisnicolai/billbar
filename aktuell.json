@@ -1,20 +1,15 @@
 {
-  "version": "0.20.0",
+  "version": "0.20.1",
   "datum": "2026-12-22",
-  "adresse": "https://billbar.app/laden/BillBar-0.20.0.zip",
-  "sha256": "efc7fa6c5974aba718c23c75053f23d2fee18cd23436d6e75fd4c3a3063509e7",
-  "groesse": 93006108,
+  "adresse": "https://billbar.app/laden/BillBar-0.20.1.zip",
+  "sha256": "9e09c8df540e0b3141f2159322484753d76e019eb9b30697ac9cdac1f961a281",
+  "groesse": 91978480,
   "neu": [
-    "Neu auf der Übersicht: „Frei verfügbar, geschätzt“ neben dem Kontostand. BillBar zieht ab, was davon voraussichtlich noch ans Finanzamt geht, und zeigt den Rechenweg. Das ist eine Schätzung; gerechnet wird nur mit festen Abgängen, neue Einnahmen sind nicht eingerechnet.",
-    "Neu: Lastschrift fürs Finanzamt (Seite Steuern, Reiter „Weiteres“, in der Ansicht „Alles“: „Steuerberater“). BillBar lädt den amtlichen Vordruck, füllt ihn aus und gibt ihn an die Nachricht ans Finanzamt weiter. Das geht in Baden-Württemberg, Bayern, Hamburg und Hessen; für die übrigen Länder nennt BillBar den Weg und die Seite des Amts.",
-    "Handy-App: Die Verbindung zum Mac ist jetzt verschlüsselt. Schon gekoppelte Handys laufen weiter; nach dem Update der App einmal „Adresse neu einlesen (QR-Code)“ antippen, dann steht dort „Verschlüsselt: ja“. Bekommt der Mac eine neue Adresse, lernt die App sie beim nächsten Kontakt.",
-    "Zu viel gezahlt: Ein Eingang über dem offenen Rest lässt sich als Überzahlung zuordnen, BillBar erinnert an die Rückzahlung. Bei alten Stornos teilweise bezahlter Rechnungen gibt es „Erstattung festhalten“. Ein Kauf aus einem früheren Jahr, den der Lieferant erstattet, wird Einnahme im Jahr der Erstattung. Käufe, die vor dem 16.12.2026 als erstattet erkannt wurden und bisher gar nicht zählen, lassen sich am Beleg mit „Nach neuer Regel zählen“ umstellen, solange das Jahr nicht abgegeben ist.",
-    "Belege: Nennt ein Beleg verschiedene Gesamtbeträge, weist BillBar darauf hin und bestätigt ihn nicht im Stapel. Mails von unbekannten Absendern werden nie von selbst zum Beleg, Mails bekannter Lieferanten nur mit passender, bestätigter Absenderadresse. Angehängte Fotos werden immer übernommen.",
-    "Betriebsfahrzeug: mehrere Fahrzeuge im Jahr, Minderung um die Batteriekosten bei Elektro und Hybrid vor 2023, Umsatzsteuer beim Fahrtenbuch je Voranmeldung. Der DATEV-Stapel enthält jetzt die private Nutzung.",
-    "Beträge: Alle Felder lesen Zahlen gleich. Was BillBar nicht lesen kann, sperrt das Speichern und wird nicht mehr still zu 0. Überlappende Kontoauszüge ergeben keine doppelten Umsätze.",
-    "Sicherheit bei Updates: Gelingt die Kopie der Daten vor einem Update nicht, startet BillBar nicht einfach, sondern fragt nach. Antwortet der Hintergrunddienst nicht, sagt das ein Band über jeder Seite.",
-    "Aussehen: ruhigere Seitenleiste, feinere Papierkanten, kürzere Texte auf der Übersicht. KI-Modelle lassen sich mit einem Knopf laden, mit Größe und Fortschritt."
+    "Behoben: Nachrichten ans Finanzamt, auch mit Lastschriftmandat, ließen sich nicht echt senden (Fehler 610001019). BillBar nutzt jetzt die Fassung, die ELSTER dafür zulässt. Je Anhang sind höchstens 10,4 MB möglich, zusammen 38,7 MB.",
+    "Neu: Die Steuer-Identifikationsnummer lässt sich unter Einstellungen → Buchhaltung und Steuer hinterlegen. In der Nachricht ans Finanzamt ist sie dann ausgefüllt, dort gibt es auch Felder für Titel und Namenszusätze.",
+    "Übersichtlicher: Rechnung und Bank zeigen je Stelle nur noch einen kurzen Satz, die Einzelheiten stehen hinter dem Info-Symbol.",
+    "Updates: BillBar sucht bei jedem Start und danach alle 4 Stunden nach einer neuen Fassung."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "nnYBmJiU3W9aGP5LQTKDI8GvqHKWF4EBNIUJhrft+EWYfUJ/RXpCTJtVeoAOfPDV6+cvUkWlczMA0rm1SHCIDQ=="
+  "unterschrift": "O1J4SnmqSoxMe1MvLfIZycLDyUujSha1D1SW79jr4ceY0gQBz8j0AvK14UkhBwxLCm0RvbXQ3S+NNLP5aLgWAg=="
 }
