@@ -1,19 +1,20 @@
 {
-  "version": "0.19.0",
-  "datum": "2026-12-21",
-  "adresse": "https://billbar.app/laden/BillBar-0.19.0.zip",
-  "sha256": "9957f9e2560c04c7914230f11b8ddce0a26fbe7dd0eb6112af70daaea312e102",
-  "groesse": 91093684,
+  "version": "0.20.0",
+  "datum": "2026-12-22",
+  "adresse": "https://billbar.app/laden/BillBar-0.20.0.zip",
+  "sha256": "efc7fa6c5974aba718c23c75053f23d2fee18cd23436d6e75fd4c3a3063509e7",
+  "groesse": 93006108,
   "neu": [
-    "Kontostand: „Stand …“ zeigt nie mehr ein Datum in der Zukunft. Kündigt die Bank eine Buchung für einen späteren Tag an (etwa den nächsten Bankarbeitstag oder nach Neujahr), steht der Umsatz beim Tag des Abrufs mit der Marke „noch nicht gebucht, Buchung laut Bank am …“.",
-    "Bankabruf: Ein Konto wird erst „nur auf Klick“, wenn die Bank beim automatischen Abruf innerhalb von 7 Tagen zweimal eine Freigabe in der Banking-App verlangt. Schon bei der ersten Anfrage sagt BillBar, was beim zweiten Mal passiert; an der Kontokarte steht der Grund und der Knopf „Wieder automatisch abrufen“.",
-    "Neu: Nachricht ans Finanzamt (Seite Steuern) mit Betreff, Text und PDF-Anhängen. BillBar prüft sie mit ELSTER, ohne zu senden, und zeigt eine Vorschau. Senden verlangt ein Organisationszertifikat oder ein mit Deiner Steuer-IdNr. registriertes Zertifikat.",
-    "Jahreswechsel: Belege vom Dezember, die im Januar noch unbezahlt sind, sortiert BillBar nicht mehr still aus. Ist eine Rechnung oder ein Beleg von Hand als bezahlt erfasst und kommt die Buchung auf dem Konto in einem anderen Jahr oder Voranmeldungszeitraum, fragt BillBar, welcher Tag gilt; bis dahin zählt der Tag von Hand.",
-    "Bank: Eine Kundenzahlung, zu der eine Rechnung über denselben Betrag passt, wird nie mehr als Erstattung gewertet. Eine Sammelüberweisung rechnet mit dem offenen Rest jeder Rechnung, die letzte darf einen Teilbetrag bekommen.",
-    "Mahnung: Hat sich der offene Betrag seit dem Erzeugen geändert (etwa durch eine Teilzahlung), bricht der Versand ab und nennt beide Beträge.",
-    "Belege: Gleiche Rechnungsnummer sortiert nur noch aus, wenn auch Betrag und Datum gleich sind, Gutschriften nie. Ein Fund aus einer Mail gilt nur bei passendem Händler als schon belegt. Ein gebuchter Umsatz entfernt nur noch den passenden vorgemerkten.",
-    "Kleinigkeiten: Die Meldung „Bankabruf gescheitert“ bleibt nach dem Wegklicken weg, bis ein neuer Abruf scheitert; „Ohne Beleg → Privat“ erklärt sich besser."
+    "Neu auf der Übersicht: „Frei verfügbar, geschätzt“ neben dem Kontostand. BillBar zieht ab, was davon voraussichtlich noch ans Finanzamt geht, und zeigt den Rechenweg. Das ist eine Schätzung; gerechnet wird nur mit festen Abgängen, neue Einnahmen sind nicht eingerechnet.",
+    "Neu: Lastschrift fürs Finanzamt (Seite Steuern, Reiter „Weiteres“, in der Ansicht „Alles“: „Steuerberater“). BillBar lädt den amtlichen Vordruck, füllt ihn aus und gibt ihn an die Nachricht ans Finanzamt weiter. Das geht in Baden-Württemberg, Bayern, Hamburg und Hessen; für die übrigen Länder nennt BillBar den Weg und die Seite des Amts.",
+    "Handy-App: Die Verbindung zum Mac ist jetzt verschlüsselt. Schon gekoppelte Handys laufen weiter; nach dem Update der App einmal „Adresse neu einlesen (QR-Code)“ antippen, dann steht dort „Verschlüsselt: ja“. Bekommt der Mac eine neue Adresse, lernt die App sie beim nächsten Kontakt.",
+    "Zu viel gezahlt: Ein Eingang über dem offenen Rest lässt sich als Überzahlung zuordnen, BillBar erinnert an die Rückzahlung. Bei alten Stornos teilweise bezahlter Rechnungen gibt es „Erstattung festhalten“. Ein Kauf aus einem früheren Jahr, den der Lieferant erstattet, wird Einnahme im Jahr der Erstattung. Käufe, die vor dem 16.12.2026 als erstattet erkannt wurden und bisher gar nicht zählen, lassen sich am Beleg mit „Nach neuer Regel zählen“ umstellen, solange das Jahr nicht abgegeben ist.",
+    "Belege: Nennt ein Beleg verschiedene Gesamtbeträge, weist BillBar darauf hin und bestätigt ihn nicht im Stapel. Mails von unbekannten Absendern werden nie von selbst zum Beleg, Mails bekannter Lieferanten nur mit passender, bestätigter Absenderadresse. Angehängte Fotos werden immer übernommen.",
+    "Betriebsfahrzeug: mehrere Fahrzeuge im Jahr, Minderung um die Batteriekosten bei Elektro und Hybrid vor 2023, Umsatzsteuer beim Fahrtenbuch je Voranmeldung. Der DATEV-Stapel enthält jetzt die private Nutzung.",
+    "Beträge: Alle Felder lesen Zahlen gleich. Was BillBar nicht lesen kann, sperrt das Speichern und wird nicht mehr still zu 0. Überlappende Kontoauszüge ergeben keine doppelten Umsätze.",
+    "Sicherheit bei Updates: Gelingt die Kopie der Daten vor einem Update nicht, startet BillBar nicht einfach, sondern fragt nach. Antwortet der Hintergrunddienst nicht, sagt das ein Band über jeder Seite.",
+    "Aussehen: ruhigere Seitenleiste, feinere Papierkanten, kürzere Texte auf der Übersicht. KI-Modelle lassen sich mit einem Knopf laden, mit Größe und Fortschritt."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "zbNYguJk44qr8i+oxrb6SRuTlaOhOO033FQVx5bcR2LmoZ6Wb2k25GvhAfA1caewZ5NSuWtkbyR4Iz0nv+fBBg=="
+  "unterschrift": "nnYBmJiU3W9aGP5LQTKDI8GvqHKWF4EBNIUJhrft+EWYfUJ/RXpCTJtVeoAOfPDV6+cvUkWlczMA0rm1SHCIDQ=="
 }
