@@ -1,15 +1,21 @@
 {
-  "version": "0.20.1",
+  "version": "0.20.2",
   "datum": "2026-12-22",
-  "adresse": "https://billbar.app/laden/BillBar-0.20.1.zip",
-  "sha256": "9e09c8df540e0b3141f2159322484753d76e019eb9b30697ac9cdac1f961a281",
-  "groesse": 91978480,
+  "adresse": "https://billbar.app/laden/BillBar-0.20.2.zip",
+  "sha256": "0146ae989d5311b7b721a2a41c1c09c45c2b66e0cd99f7bde1470c229bdf01aa",
+  "groesse": 92675943,
   "neu": [
-    "Behoben: Nachrichten ans Finanzamt, auch mit Lastschriftmandat, ließen sich nicht echt senden (Fehler 610001019). BillBar nutzt jetzt die Fassung, die ELSTER dafür zulässt. Je Anhang sind höchstens 10,4 MB möglich, zusammen 38,7 MB.",
-    "Neu: Die Steuer-Identifikationsnummer lässt sich unter Einstellungen → Buchhaltung und Steuer hinterlegen. In der Nachricht ans Finanzamt ist sie dann ausgefüllt, dort gibt es auch Felder für Titel und Namenszusätze.",
-    "Übersichtlicher: Rechnung und Bank zeigen je Stelle nur noch einen kurzen Satz, die Einzelheiten stehen hinter dem Info-Symbol.",
-    "Updates: BillBar sucht bei jedem Start und danach alle 4 Stunden nach einer neuen Fassung."
+    "Neu: Bucht das Finanzamt bei Dir ab, trägst Du das unter Steuern bei „Lastschrift fürs Finanzamt“ ein, auf Wunsch mit Mandatsreferenz. Übersicht und Fahrplan zeigen dann, was abgebucht wird, und BillBar warnt, wenn das Konto dafür nicht reicht. An die Voranmeldung erinnert es weiter. In Berlin, Bremen und Hamburg geht das auch mit der Gewerbesteuer.",
+    "Neu: Fehlt zu einer Abbuchung der Beleg, sucht „In Mails suchen“ auf der Seite Bank gezielt in Deinen Posteingängen (nur Apple Mail). BillBar zeigt Mails, in denen der Betrag steht, übernommen wird erst mit Deinem Klick.",
+    "Rechnungen mit 0 %: Bei steuerfreien Leistungen gibst Du die Nummer des § 4 UStG an, sie steht auf der Rechnung und in der Umsatzsteuererklärung. Leistungen an Firmen im EU-Ausland gehen auch als einzelne Position mit Reverse Charge.",
+    "Voranmeldung und Zusammenfassende Meldung: Skonto und ausgebuchte Reste bei Kunden im Ausland zählen jetzt mit. Bei Soll-Versteuerung kommt Kz 50 für uneinbringliche Forderungen dazu. Schon abgegebene Zeiträume können deshalb eine Abweichung zeigen: bitte ansehen.",
+    "Export für die Steuerberatung: Ältere Rechnungen mit 0 % ohne Grund stehen in der Buchungsliste jetzt ohne Konto statt auf dem Konto für 19 %. Im DATEV-Format fehlen sie im Stapel, „DATEV Hinweise.txt“ nennt sie zum Buchen von Hand.",
+    "Titel wie „Dr.“ stehen auf Rechnungen und Angeboten. Der Hinweis auf eine neue Bankverbindung steht auch auf Mahnungen, Angeboten, Auftragsbestätigungen und Korrekturen.",
+    "Mehrere Benutzer: Entfernte Benutzer lassen sich mit ihren Daten wieder aufnehmen, wenn sie ab dieser Fassung entfernt wurden. Fristen-Erinnerung und automatischer Bankabruf laufen jetzt auch bei weiteren Benutzern, solange sie geöffnet sind.",
+    "Kleineres: „Berichtigung nötig“ lässt sich je Zeitraum aus der Übersicht ausblenden, die Pflicht zur Berichtigung bleibt. Die Hilfe findet auch Angebote.",
+    "Übersichtlicher: Im ganzen Programm steht je Stelle nur noch ein kurzer Satz, die Einzelheiten stehen hinter dem Info-Symbol.",
+    "Behoben: Kreuze „mitbestellt“ am Angebot bleiben beim Speichern erhalten. „Mehrere Belege“ addiert keine verschiedenen Währungen mehr. Der Import einer Bank-Datei meldet ausgelassene Zeilen. Zahlenfelder warnen bei Buchstaben. Im schmalen Fenster verdeckt nichts mehr den Knopf „Fertigstellen“."
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "O1J4SnmqSoxMe1MvLfIZycLDyUujSha1D1SW79jr4ceY0gQBz8j0AvK14UkhBwxLCm0RvbXQ3S+NNLP5aLgWAg=="
+  "unterschrift": "1cVWCiy6fdX8H2FEVjxCkaGrkZSNRBk4tuQcILnDBQ0s45bJqMUmgBFFMDyqzgosriLObN41Nq74M5AlV1GbBA=="
 }
