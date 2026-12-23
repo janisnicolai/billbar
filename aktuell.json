@@ -1,19 +1,21 @@
 {
-  "version": "0.20.3",
+  "version": "0.20.4",
   "datum": "2026-12-23",
-  "adresse": "https://billbar.app/laden/BillBar-0.20.3.zip",
-  "sha256": "2fad6c3fa703481d780afe8774e7122f221708a56a54b62742cc65b004c14439",
-  "groesse": 92755361,
+  "adresse": "https://billbar.app/laden/BillBar-0.20.4.zip",
+  "sha256": "055a32e4b7e2cb3e0361447daeb54e314da5e0d30eeda326a10feff8c550e56d",
+  "groesse": 93760147,
   "neu": [
-    "In Mails suchen: BillBar findet Rechnungen jetzt auch über den Betrag im angehängten PDF, ohne Suchwort",
-    "Über Dich: weitere Fragen, zum Beispiel zum Firmenwagen; beantwortete Gruppen sind grün, was Du nicht brauchst, blendet BillBar aus",
-    "Bank: Bei Amazon-Lastschriften mit Bestellnummer führt ein Link direkt zur Bestellung",
-    "Übersicht, Ausgaben, Bank und Steuern laden deutlich schneller",
-    "Aussehen: dezente Markierung in der Seitenleiste und neue Farbtöne (Murmeltier, Senf, Brombeere, Pflaume, Cord, Moos); Dein bisheriger Farbton wird umgestellt, das Orange bleibt",
-    "Fehlermeldungen stehen jetzt direkt beim Knopf, leere Datumsfelder sind als leer zu erkennen",
-    "Mehrere Benutzer: täglicher Lauf auch für geschlossene Benutzer, entfernte Benutzer lassen sich mit Touch ID oder Mac-Passwort wieder aufnehmen",
-    "Prüfungen: eigene IBAN und USt-IdNr. werden beim Ändern geprüft, der DATEV-Export weist auf teilbezahlte Rechnungen hin"
+    "Nummern: Laufende Nummern mit Jahr beginnen am 1. Januar wieder bei 001, unter Einstellungen → Nummernkreise abschaltbar; Muster mit Kundennummer zählen wie bisher",
+    "Rechnungen: QR-Code zum Bezahlen auf Rechnung, Erinnerung und Mahnung, einzuschalten in den Einstellungen",
+    "Angebote und Rechnungen: Gesamtrabatt, Überschriften mit Zwischensummen und Alternativpositionen",
+    "Dauerbeleg: Verträge wie Miete oder Leasing einmal hinterlegen, je Abbuchung entsteht der Beleg",
+    "Für die Steuerberatung: Export je Monat oder Quartal mit Nachträgen, Verfahrensdokumentation als PDF",
+    "Umsatzsteuer: Wechsel vom Kleinunternehmer zur Umsatzsteuer mitten im Jahr; mit „Selbstständig seit“ keine Fristen für die Zeit davor",
+    "Aussehen: ruhigere Übersicht (das Murmeltier kommt, wenn alles erledigt ist), Beträge in normaler Schrift, kürzere Texte",
+    "Zweiter Mac: Die Verbindung ist jetzt verschlüsselt; gekoppelte Macs stellen von selbst um, sobald beide aktualisiert sind",
+    "Sicherheit: Beim Zurückspielen einer Sicherung bleiben Deine bisherigen Dateien erhalten, eine volle Festplatte bekommt eine klare Meldung",
+    "Prüfungen: Rückfrage bei doppelt erfassten Rechnungen, Hinweis bei unpassender Steuer und vertippten Jahren"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "GTMEWu7bFmeSRH39KmgK5s2YxVw6RLSSjft+7W8nhA7msw2oWRXW0MAOmCfpfBVbSx2dGm+fynWB50IPPMDXBw=="
+  "unterschrift": "Yu4oD1n2ppKTeJFS5ZHsP+3u08NkeGQaxruN8gy8sUWHgigD96nHVtBlJOERjroRZxItGxDHjRFLQNkGk9RHAQ=="
 }
