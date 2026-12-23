@@ -1,21 +1,19 @@
 {
-  "version": "0.20.2",
-  "datum": "2026-12-22",
-  "adresse": "https://billbar.app/laden/BillBar-0.20.2.zip",
-  "sha256": "0146ae989d5311b7b721a2a41c1c09c45c2b66e0cd99f7bde1470c229bdf01aa",
-  "groesse": 92675943,
+  "version": "0.20.3",
+  "datum": "2026-12-23",
+  "adresse": "https://billbar.app/laden/BillBar-0.20.3.zip",
+  "sha256": "2fad6c3fa703481d780afe8774e7122f221708a56a54b62742cc65b004c14439",
+  "groesse": 92755361,
   "neu": [
-    "Neu: Bucht das Finanzamt bei Dir ab, trägst Du das unter Steuern bei „Lastschrift fürs Finanzamt“ ein, auf Wunsch mit Mandatsreferenz. Übersicht und Fahrplan zeigen dann, was abgebucht wird, und BillBar warnt, wenn das Konto dafür nicht reicht. An die Voranmeldung erinnert es weiter. In Berlin, Bremen und Hamburg geht das auch mit der Gewerbesteuer.",
-    "Neu: Fehlt zu einer Abbuchung der Beleg, sucht „In Mails suchen“ auf der Seite Bank gezielt in Deinen Posteingängen (nur Apple Mail). BillBar zeigt Mails, in denen der Betrag steht, übernommen wird erst mit Deinem Klick.",
-    "Rechnungen mit 0 %: Bei steuerfreien Leistungen gibst Du die Nummer des § 4 UStG an, sie steht auf der Rechnung und in der Umsatzsteuererklärung. Leistungen an Firmen im EU-Ausland gehen auch als einzelne Position mit Reverse Charge.",
-    "Voranmeldung und Zusammenfassende Meldung: Skonto und ausgebuchte Reste bei Kunden im Ausland zählen jetzt mit. Bei Soll-Versteuerung kommt Kz 50 für uneinbringliche Forderungen dazu. Schon abgegebene Zeiträume können deshalb eine Abweichung zeigen: bitte ansehen.",
-    "Export für die Steuerberatung: Ältere Rechnungen mit 0 % ohne Grund stehen in der Buchungsliste jetzt ohne Konto statt auf dem Konto für 19 %. Im DATEV-Format fehlen sie im Stapel, „DATEV Hinweise.txt“ nennt sie zum Buchen von Hand.",
-    "Titel wie „Dr.“ stehen auf Rechnungen und Angeboten. Der Hinweis auf eine neue Bankverbindung steht auch auf Mahnungen, Angeboten, Auftragsbestätigungen und Korrekturen.",
-    "Mehrere Benutzer: Entfernte Benutzer lassen sich mit ihren Daten wieder aufnehmen, wenn sie ab dieser Fassung entfernt wurden. Fristen-Erinnerung und automatischer Bankabruf laufen jetzt auch bei weiteren Benutzern, solange sie geöffnet sind.",
-    "Kleineres: „Berichtigung nötig“ lässt sich je Zeitraum aus der Übersicht ausblenden, die Pflicht zur Berichtigung bleibt. Die Hilfe findet auch Angebote.",
-    "Übersichtlicher: Im ganzen Programm steht je Stelle nur noch ein kurzer Satz, die Einzelheiten stehen hinter dem Info-Symbol.",
-    "Behoben: Kreuze „mitbestellt“ am Angebot bleiben beim Speichern erhalten. „Mehrere Belege“ addiert keine verschiedenen Währungen mehr. Der Import einer Bank-Datei meldet ausgelassene Zeilen. Zahlenfelder warnen bei Buchstaben. Im schmalen Fenster verdeckt nichts mehr den Knopf „Fertigstellen“."
+    "In Mails suchen: BillBar findet Rechnungen jetzt auch über den Betrag im angehängten PDF, ohne Suchwort",
+    "Über Dich: weitere Fragen, zum Beispiel zum Firmenwagen; beantwortete Gruppen sind grün, was Du nicht brauchst, blendet BillBar aus",
+    "Bank: Bei Amazon-Lastschriften mit Bestellnummer führt ein Link direkt zur Bestellung",
+    "Übersicht, Ausgaben, Bank und Steuern laden deutlich schneller",
+    "Aussehen: dezente Markierung in der Seitenleiste und neue Farbtöne (Murmeltier, Senf, Brombeere, Pflaume, Cord, Moos); Dein bisheriger Farbton wird umgestellt, das Orange bleibt",
+    "Fehlermeldungen stehen jetzt direkt beim Knopf, leere Datumsfelder sind als leer zu erkennen",
+    "Mehrere Benutzer: täglicher Lauf auch für geschlossene Benutzer, entfernte Benutzer lassen sich mit Touch ID oder Mac-Passwort wieder aufnehmen",
+    "Prüfungen: eigene IBAN und USt-IdNr. werden beim Ändern geprüft, der DATEV-Export weist auf teilbezahlte Rechnungen hin"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "1cVWCiy6fdX8H2FEVjxCkaGrkZSNRBk4tuQcILnDBQ0s45bJqMUmgBFFMDyqzgosriLObN41Nq74M5AlV1GbBA=="
+  "unterschrift": "GTMEWu7bFmeSRH39KmgK5s2YxVw6RLSSjft+7W8nhA7msw2oWRXW0MAOmCfpfBVbSx2dGm+fynWB50IPPMDXBw=="
 }
