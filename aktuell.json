@@ -1,21 +1,20 @@
 {
-  "version": "0.20.4",
+  "version": "0.20.5",
   "datum": "2026-12-23",
-  "adresse": "https://billbar.app/laden/BillBar-0.20.4.zip",
-  "sha256": "055a32e4b7e2cb3e0361447daeb54e314da5e0d30eeda326a10feff8c550e56d",
-  "groesse": 93760147,
+  "adresse": "https://billbar.app/laden/BillBar-0.20.5.zip",
+  "sha256": "aae034f23e9cd5d0b083015145fb3edd5d6cbfbfa27a414a3d2d6a24eb997f2f",
+  "groesse": 94460437,
   "neu": [
-    "Nummern: Laufende Nummern mit Jahr beginnen am 1. Januar wieder bei 001, unter Einstellungen → Nummernkreise abschaltbar; Muster mit Kundennummer zählen wie bisher",
-    "Rechnungen: QR-Code zum Bezahlen auf Rechnung, Erinnerung und Mahnung, einzuschalten in den Einstellungen",
-    "Angebote und Rechnungen: Gesamtrabatt, Überschriften mit Zwischensummen und Alternativpositionen",
-    "Dauerbeleg: Verträge wie Miete oder Leasing einmal hinterlegen, je Abbuchung entsteht der Beleg",
-    "Für die Steuerberatung: Export je Monat oder Quartal mit Nachträgen, Verfahrensdokumentation als PDF",
-    "Umsatzsteuer: Wechsel vom Kleinunternehmer zur Umsatzsteuer mitten im Jahr; mit „Selbstständig seit“ keine Fristen für die Zeit davor",
-    "Aussehen: ruhigere Übersicht (das Murmeltier kommt, wenn alles erledigt ist), Beträge in normaler Schrift, kürzere Texte",
-    "Zweiter Mac: Die Verbindung ist jetzt verschlüsselt; gekoppelte Macs stellen von selbst um, sobald beide aktualisiert sind",
-    "Sicherheit: Beim Zurückspielen einer Sicherung bleiben Deine bisherigen Dateien erhalten, eine volle Festplatte bekommt eine klare Meldung",
-    "Prüfungen: Rückfrage bei doppelt erfassten Rechnungen, Hinweis bei unpassender Steuer und vertippten Jahren"
+    "Listen: Rechnungen und Ausgaben öffnen bei vielen Einträgen deutlich schneller; gezeigt werden dieses und das letzte Jahr, ältere über die Jahreswahl, die Suche geht immer über alles",
+    "Kontakte: bezahlter Umsatz je Jahr und durchschnittliche Zahlungsdauer; fester Rabatt je Kunde als Vorgabe für neue Rechnungen und Angebote; eigener Mailtext für Angebote",
+    "Versand per Mail: ein fester Anhang (zum Beispiel AGB) für Rechnungen und Angebote, einzuschalten in den Einstellungen",
+    "Abschreibung: Vorschau je Jahr mit Restwert im Anlagenverzeichnis",
+    "Für die Steuerberatung: DATEV-Stapel mit einer Buchung je Zahlung, mehr Hinweise bei Überzahlung und Teilzahlung; die Umsatzsteuer im Export ist auf den Cent wie in der Rechnung gerundet",
+    "Betriebsprüfung: Der Export nennt fehlende Originale und Teilzahlungen",
+    "Sicherung: Beim Zurückspielen werden neuere Rechnungen beiseitegelegt statt überschrieben",
+    "Handy-App: Koppeln über den QR-Code auch mit der Kamera-App",
+    "Aussehen: ein einheitliches Orange, schmale Fenster ohne abgeschnittene Beträge"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "Yu4oD1n2ppKTeJFS5ZHsP+3u08NkeGQaxruN8gy8sUWHgigD96nHVtBlJOERjroRZxItGxDHjRFLQNkGk9RHAQ=="
+  "unterschrift": "oRYZ7+PYFyDS4bPXfu5Rpg4aMy5XI+zzojk8Ca9K0le06fRDHCqqGOjhOrQEB/a89ANCNSmpKubPL7Ij+3rdAQ=="
 }
