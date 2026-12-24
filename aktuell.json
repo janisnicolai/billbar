@@ -1,20 +1,14 @@
 {
-  "version": "0.20.5",
-  "datum": "2026-12-23",
-  "adresse": "https://billbar.app/laden/BillBar-0.20.5.zip",
-  "sha256": "aae034f23e9cd5d0b083015145fb3edd5d6cbfbfa27a414a3d2d6a24eb997f2f",
-  "groesse": 94460437,
+  "version": "0.20.6",
+  "datum": "2026-12-24",
+  "adresse": "https://billbar.app/laden/BillBar-0.20.6.zip",
+  "sha256": "d57cd1d258bbf8d2082a10a77c1d0072dce2306c22cc6a7259d23f360209017d",
+  "groesse": 94453326,
   "neu": [
-    "Listen: Rechnungen und Ausgaben öffnen bei vielen Einträgen deutlich schneller; gezeigt werden dieses und das letzte Jahr, ältere über die Jahreswahl, die Suche geht immer über alles",
-    "Kontakte: bezahlter Umsatz je Jahr und durchschnittliche Zahlungsdauer; fester Rabatt je Kunde als Vorgabe für neue Rechnungen und Angebote; eigener Mailtext für Angebote",
-    "Versand per Mail: ein fester Anhang (zum Beispiel AGB) für Rechnungen und Angebote, einzuschalten in den Einstellungen",
-    "Abschreibung: Vorschau je Jahr mit Restwert im Anlagenverzeichnis",
-    "Für die Steuerberatung: DATEV-Stapel mit einer Buchung je Zahlung, mehr Hinweise bei Überzahlung und Teilzahlung; die Umsatzsteuer im Export ist auf den Cent wie in der Rechnung gerundet",
-    "Betriebsprüfung: Der Export nennt fehlende Originale und Teilzahlungen",
-    "Sicherung: Beim Zurückspielen werden neuere Rechnungen beiseitegelegt statt überschrieben",
-    "Handy-App: Koppeln über den QR-Code auch mit der Kamera-App",
-    "Aussehen: ein einheitliches Orange, schmale Fenster ohne abgeschnittene Beträge"
+    "Zweiter Mac: Bekommt der Mac mit den Daten eine neue Netzadresse, findet BillBar ihn jetzt selbst wieder",
+    "Zweiter Mac: Ein Name mit Großbuchstaben als Adresse (zum Beispiel Mac-Mini.local) führt nicht mehr dazu, dass BillBar bei „Verbinde mit …“ hängen bleibt",
+    "Zweiter Mac: Der Hinweis „nicht erreichbar“ sagt, was zu prüfen ist"
   ],
   "seite": "https://github.com/janisnicolai/billbar/releases/latest",
-  "unterschrift": "oRYZ7+PYFyDS4bPXfu5Rpg4aMy5XI+zzojk8Ca9K0le06fRDHCqqGOjhOrQEB/a89ANCNSmpKubPL7Ij+3rdAQ=="
+  "unterschrift": "xz4qHoBp98eZncGX2O4DzmfNg3O5YD8TTkx111s7EE8gICOmIsqRN/5SY+Qy69c8lIvfEAYnCDbTPU1f2iDtBg=="
 }
